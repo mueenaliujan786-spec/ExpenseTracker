@@ -1,0 +1,40 @@
+com.tempapp-res-0 C:\Projects\ExpenseTracker\android\app\build\generated\res\createBundleReleaseJsAndAssets
+com.tempapp-pngs-1 C:\Projects\ExpenseTracker\android\app\build\generated\res\pngs\release
+com.tempapp-resValues-2 C:\Projects\ExpenseTracker\android\app\build\generated\res\resValues\release
+com.tempapp-packageReleaseResources-3 C:\Projects\ExpenseTracker\android\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.tempapp-packageReleaseResources-4 C:\Projects\ExpenseTracker\android\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.tempapp-merged_res-5 C:\Projects\ExpenseTracker\android\app\build\intermediates\merged_res\release
+com.tempapp-main-6 C:\Projects\ExpenseTracker\android\app\src\main\res
+com.tempapp-release-7 C:\Projects\ExpenseTracker\android\app\src\release\res
+com.tempapp-packaged_res-8 C:\Projects\ExpenseTracker\node_modules\@react-native-async-storage\async-storage\android\build\intermediates\packaged_res\release
+com.tempapp-packaged_res-9 C:\Projects\ExpenseTracker\node_modules\react-native-safe-area-context\android\build\intermediates\packaged_res\release
+com.tempapp-packaged_res-10 C:\Projects\ExpenseTracker\node_modules\react-native-screens\android\build\intermediates\packaged_res\release
+com.tempapp-jetified-appcompat-resources-1.6.1-11 C:\Users\i5 74h\.gradle\caches\transforms-3\061d078e19c3ae7d999b8bf4f4fbd3f7\transformed\jetified-appcompat-resources-1.6.1\res
+com.tempapp-jetified-lifecycle-viewmodel-savedstate-2.5.1-12 C:\Users\i5 74h\.gradle\caches\transforms-3\0c17d1aa2ccc813649d410d5ca1839aa\transformed\jetified-lifecycle-viewmodel-savedstate-2.5.1\res
+com.tempapp-recyclerview-1.1.0-13 C:\Users\i5 74h\.gradle\caches\transforms-3\0fd1425c12b4ad547fe75169beca3740\transformed\recyclerview-1.1.0\res
+com.tempapp-core-1.9.0-14 C:\Users\i5 74h\.gradle\caches\transforms-3\13659b94c66de92d98d7f8af61234b95\transformed\core-1.9.0\res
+com.tempapp-jetified-tracing-1.1.0-15 C:\Users\i5 74h\.gradle\caches\transforms-3\1b375b5e368b03c6f05fa335182ca0d8\transformed\jetified-tracing-1.1.0\res
+com.tempapp-transition-1.2.0-16 C:\Users\i5 74h\.gradle\caches\transforms-3\345ebcb3e4094628456bcdee8e74a5da\transformed\transition-1.2.0\res
+com.tempapp-jetified-autofill-1.1.0-17 C:\Users\i5 74h\.gradle\caches\transforms-3\38344280fe9342d918737701bd2e1811\transformed\jetified-autofill-1.1.0\res
+com.tempapp-jetified-emoji2-views-helper-1.2.0-18 C:\Users\i5 74h\.gradle\caches\transforms-3\46d614963c22b23ab93f8be235bc125f\transformed\jetified-emoji2-views-helper-1.2.0\res
+com.tempapp-jetified-startup-runtime-1.1.1-19 C:\Users\i5 74h\.gradle\caches\transforms-3\57875db857c52963776a564122dcb84b\transformed\jetified-startup-runtime-1.1.1\res
+com.tempapp-swiperefreshlayout-1.1.0-20 C:\Users\i5 74h\.gradle\caches\transforms-3\5b356190bdf4bb7065067fc153a69c6d\transformed\swiperefreshlayout-1.1.0\res
+com.tempapp-lifecycle-livedata-core-2.5.1-21 C:\Users\i5 74h\.gradle\caches\transforms-3\605c5c983d653fbcbe978ef5aeb9a8b2\transformed\lifecycle-livedata-core-2.5.1\res
+com.tempapp-cardview-1.0.0-22 C:\Users\i5 74h\.gradle\caches\transforms-3\6119c53d075509c7c00b74ccdeb41c3b\transformed\cardview-1.0.0\res
+com.tempapp-jetified-savedstate-1.2.0-23 C:\Users\i5 74h\.gradle\caches\transforms-3\699d8495cfbcf29796d79737ecf7fe4f\transformed\jetified-savedstate-1.2.0\res
+com.tempapp-jetified-core-ktx-1.9.0-24 C:\Users\i5 74h\.gradle\caches\transforms-3\6fdd42089cdfdb89a5f7c93d6af7471d\transformed\jetified-core-ktx-1.9.0\res
+com.tempapp-jetified-lifecycle-process-2.4.1-25 C:\Users\i5 74h\.gradle\caches\transforms-3\71b91ea8216105cda74b0317da307340\transformed\jetified-lifecycle-process-2.4.1\res
+com.tempapp-jetified-react-android-0.73.0-release-26 C:\Users\i5 74h\.gradle\caches\transforms-3\7efa1d35f49fbea5eebf50dfe19d52d4\transformed\jetified-react-android-0.73.0-release\res
+com.tempapp-jetified-viewpager2-1.0.0-27 C:\Users\i5 74h\.gradle\caches\transforms-3\933cca3d682df19ab6b85bbd4417e041\transformed\jetified-viewpager2-1.0.0\res
+com.tempapp-drawerlayout-1.1.1-28 C:\Users\i5 74h\.gradle\caches\transforms-3\9b7c687cf2ef0cdf849c0c1404623f4f\transformed\drawerlayout-1.1.1\res
+com.tempapp-lifecycle-viewmodel-2.5.1-29 C:\Users\i5 74h\.gradle\caches\transforms-3\aa8b400e3fa62f6a4287be6e71a3821f\transformed\lifecycle-viewmodel-2.5.1\res
+com.tempapp-appcompat-1.6.1-30 C:\Users\i5 74h\.gradle\caches\transforms-3\b3627ca143232ec2ceb6e319eb18971d\transformed\appcompat-1.6.1\res
+com.tempapp-fragment-1.3.6-31 C:\Users\i5 74h\.gradle\caches\transforms-3\b3aae516de8ada04cd390a9558584616\transformed\fragment-1.3.6\res
+com.tempapp-lifecycle-runtime-2.5.1-32 C:\Users\i5 74h\.gradle\caches\transforms-3\c2c67d6ef97116786f5e00cacbb4d36d\transformed\lifecycle-runtime-2.5.1\res
+com.tempapp-material-1.9.0-33 C:\Users\i5 74h\.gradle\caches\transforms-3\d3a8a24834f295d8078f18b8298041f7\transformed\material-1.9.0\res
+com.tempapp-constraintlayout-2.0.1-34 C:\Users\i5 74h\.gradle\caches\transforms-3\dd997c22ecb777a9e0898386a3d502a5\transformed\constraintlayout-2.0.1\res
+com.tempapp-jetified-activity-1.6.0-35 C:\Users\i5 74h\.gradle\caches\transforms-3\e58f5a5a9361b8dc0ec210eacdd61c46\transformed\jetified-activity-1.6.0\res
+com.tempapp-jetified-drawee-3.1.3-36 C:\Users\i5 74h\.gradle\caches\transforms-3\ec5ffae71883a2ffe61d9bb0ecd6125b\transformed\jetified-drawee-3.1.3\res
+com.tempapp-jetified-annotation-experimental-1.3.0-37 C:\Users\i5 74h\.gradle\caches\transforms-3\efce1b44886555346c024fcbf6fda611\transformed\jetified-annotation-experimental-1.3.0\res
+com.tempapp-coordinatorlayout-1.2.0-38 C:\Users\i5 74h\.gradle\caches\transforms-3\f1ad4007c9d50652fdaa15828c92907b\transformed\coordinatorlayout-1.2.0\res
+com.tempapp-jetified-emoji2-1.2.0-39 C:\Users\i5 74h\.gradle\caches\transforms-3\faa3592d2fc203d6c74b9a5f601058a1\transformed\jetified-emoji2-1.2.0\res
